@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Migrate from Netlify to Coolify (November 28, 2026) — Step-by-Step Guide</title>
+  <title>How to Migrate from Netlify to Coolify (November 29, 2026) — Step-by-Step Guide</title>
   <meta name="description" content="Complete step-by-step guide to migrating from Netlify to Coolify. Export your data, set up Coolify, and switch your team — save Free / $19-$99/month.">
   <meta name="keywords" content="migrate Netlify to Coolify, Netlify to Coolify migration, how to switch from Netlify, Coolify migration guide">
   <link rel="canonical" href="https://osalfinder.com/migrate-netlify-to-coolify/">
   <meta name="robots" content="index, follow">
   <meta name="google-adsense-account" content="ca-pub-4633315697698743">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="How to Migrate from Netlify to Coolify (November 28, 2026) — Step-by-Step Guide">
+  <meta property="og:title" content="How to Migrate from Netlify to Coolify (November 29, 2026) — Step-by-Step Guide">
   <meta property="og:description" content="Complete step-by-step guide to migrating from Netlify to Coolify. Export your data, set up Coolify, and switch your team — save Free / $19-$99/month.">
   <meta property="og:url" content="https://osalfinder.com/migrate-netlify-to-coolify/">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4633315697698743" crossorigin="anonymous"></script>
@@ -24,23 +24,23 @@
   "step": [
     {
       "@type": "HowToStep",
-      "text": "Export Site Settings: In Netlify, download the `netlify.toml` configuration and any environment variables via the UI or API."
+      "text": "Export Netlify site configuration – use the Netlify CLI `netlify sites:export <site-id> --output netlify-export.zip` to download build settings, redirects, and environment variables."
     },
     {
       "@type": "HowToStep",
-      "text": "Containerize the Build: Convert the Netlify build command into a Dockerfile (e.g., `RUN npm run build`)."
+      "text": "Prepare Docker images – create Dockerfiles for each front‑end or function, matching the Node/Python versions used in Netlify builds."
     },
     {
       "@type": "HowToStep",
-      "text": "Push to Git: Commit the Dockerfile and updated source to a Git repository accessible by Coolify."
+      "text": "Set up Coolify server – provision a VM (e.g., 2 vCPU, 4 GB RAM) and install Coolify via the official Docker Compose script."
     },
     {
       "@type": "HowToStep",
-      "text": "Create a Coolify Project: In the Coolify dashboard, add a new “Docker Compose” project, point it at the Git repo, and map the build artifact to the desired service (e.g., Nginx for static files)."
+      "text": "Import project – in the Coolify dashboard, click New Project → Import from Zip, select the `netlify-export.zip`, and map environment variables. Coolify will auto‑detect the Dockerfile and create a service."
     },
     {
       "@type": "HowToStep",
-      "text": "Configure DNS & SSL: Point your domain’s A/CNAME records to the Coolify host and enable Let’s Encrypt via Coolify’s built‑in SSL manager. Verify that all environment variables and webhook integrations are replicated."
+      "text": "Redirect DNS – update your domain’s CNAME/A records to point to the Coolify host or attach a CDN (Cloudflare, Fastly) for edge caching. Verify traffic with a staged rollout before deactivating Netlify."
     }
   ]
 }
@@ -96,7 +96,7 @@
     <span class="hero-badge">💰 Save Free / $19-$99/month</span>
     <span class="hero-badge">🔓 Own your data</span>
     
-    <span class="hero-badge">📅 November 28, 2026</span>
+    <span class="hero-badge">📅 November 29, 2026</span>
   </div>
 </div>
 <div class="content">
