@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Migrate from Grammarly to LanguageTool (November 30, 2026) — Step-by-Step Guide</title>
+  <title>How to Migrate from Grammarly to LanguageTool (December 02, 2026) — Step-by-Step Guide</title>
   <meta name="description" content="Complete step-by-step guide to migrating from Grammarly to LanguageTool. Export your data, set up LanguageTool, and switch your team — save Free / $12-$15/month.">
   <meta name="keywords" content="migrate Grammarly to LanguageTool, Grammarly to LanguageTool migration, how to switch from Grammarly, LanguageTool migration guide">
   <link rel="canonical" href="https://osalfinder.com/migrate-grammarly-to-languagetool/">
   <meta name="robots" content="index, follow">
   <meta name="google-adsense-account" content="ca-pub-4633315697698743">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="How to Migrate from Grammarly to LanguageTool (November 30, 2026) — Step-by-Step Guide">
+  <meta property="og:title" content="How to Migrate from Grammarly to LanguageTool (December 02, 2026) — Step-by-Step Guide">
   <meta property="og:description" content="Complete step-by-step guide to migrating from Grammarly to LanguageTool. Export your data, set up LanguageTool, and switch your team — save Free / $12-$15/month.">
   <meta property="og:url" content="https://osalfinder.com/migrate-grammarly-to-languagetool/">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4633315697698743" crossorigin="anonymous"></script>
@@ -24,19 +24,23 @@
   "step": [
     {
       "@type": "HowToStep",
-      "text": "Export existing user glossaries and custom dictionaries from Grammarly if stored in personal settings, noting that rules must be manually recreated in LanguageTool."
+      "text": "Export existing documents from Grammarly as plain‑text (`.txt`) or Microsoft Word (`.docx`)."
     },
     {
       "@type": "HowToStep",
-      "text": "Provision a dedicated server or Docker container running the LanguageTool self-hosted backend image on your internal network."
+      "text": "Install LanguageTool on a server using Docker: `docker run -d -p 8010:8010 silviof/languagetool`."
     },
     {
       "@type": "HowToStep",
-      "text": "Configure your organization's browser extensions and desktop text editor clients to point to your internal LanguageTool server URL rather than the public API."
+      "text": "Convert exported files to UTF‑8 plain text if needed."
     },
     {
       "@type": "HowToStep",
-      "text": "Test grammar checking functionality and custom rule matches across pilot user endpoints to ensure parity before deprecating active Grammarly subscriptions."
+      "text": "Run batch checks via LanguageTool’s REST API: `POST http://localhost:8010/v2/check` with the file content."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Import corrected files back into your workflow (e.g., push to Git, upload to CMS) and decommission Grammarly licenses."
     }
   ]
 }
@@ -92,7 +96,7 @@
     <span class="hero-badge">💰 Save Free / $12-$15/month</span>
     <span class="hero-badge">🔓 Own your data</span>
     
-    <span class="hero-badge">📅 November 30, 2026</span>
+    <span class="hero-badge">📅 December 02, 2026</span>
   </div>
 </div>
 <div class="content">

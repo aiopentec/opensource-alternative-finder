@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Migrate from Sentry to GlitchTip (November 30, 2026) — Step-by-Step Guide</title>
+  <title>How to Migrate from Sentry to GlitchTip (December 02, 2026) — Step-by-Step Guide</title>
   <meta name="description" content="Complete step-by-step guide to migrating from Sentry to GlitchTip. Export your data, set up GlitchTip, and switch your team — save Free / $26-$80+/month.">
   <meta name="keywords" content="migrate Sentry to GlitchTip, Sentry to GlitchTip migration, how to switch from Sentry, GlitchTip migration guide">
   <link rel="canonical" href="https://osalfinder.com/migrate-sentry-to-glitchtip/">
   <meta name="robots" content="index, follow">
   <meta name="google-adsense-account" content="ca-pub-4633315697698743">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="How to Migrate from Sentry to GlitchTip (November 30, 2026) — Step-by-Step Guide">
+  <meta property="og:title" content="How to Migrate from Sentry to GlitchTip (December 02, 2026) — Step-by-Step Guide">
   <meta property="og:description" content="Complete step-by-step guide to migrating from Sentry to GlitchTip. Export your data, set up GlitchTip, and switch your team — save Free / $26-$80+/month.">
   <meta property="og:url" content="https://osalfinder.com/migrate-sentry-to-glitchtip/">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4633315697698743" crossorigin="anonymous"></script>
@@ -24,19 +24,23 @@
   "step": [
     {
       "@type": "HowToStep",
-      "text": "Deploy GlitchTip using Docker and configure your PostgreSQL database and environment variables."
+      "text": "Export data from Sentry: Use Sentry’s API to download issues in JSON (`/api/0/projects/{org}/{project}/issues/`)."
     },
     {
       "@type": "HowToStep",
-      "text": "Update your application's error tracking initialization code by pointing the `dsn` URL from your Sentry project to your new GlitchTip instance endpoint."
+      "text": "Prepare PostgreSQL: Set up a PostgreSQL instance compatible with GlitchTip’s schema (default Docker image includes migration scripts)."
     },
     {
       "@type": "HowToStep",
-      "text": "Keep your existing Sentry client SDKs installed, as GlitchTip supports standard Sentry client protocols natively without requiring code rewrites."
+      "text": "Run GlitchTip import tool: Clone the GlitchTip repo and execute `python manage.py import_sentry /path/to/export.json`."
     },
     {
       "@type": "HowToStep",
-      "text": "Export historical configurations manually if needed, and verify event ingestion by triggering a test exception in your staging environment."
+      "text": "Update SDK DSNs: Replace Sentry DSN keys in your applications with the GlitchTip DSN generated after deployment."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Validate and cut over: Verify that new events appear in GlitchTip, then decommission the Sentry organization."
     }
   ]
 }
@@ -92,7 +96,7 @@
     <span class="hero-badge">💰 Save Free / $26-$80+/month</span>
     <span class="hero-badge">🔓 Own your data</span>
     
-    <span class="hero-badge">📅 November 30, 2026</span>
+    <span class="hero-badge">📅 December 02, 2026</span>
   </div>
 </div>
 <div class="content">
