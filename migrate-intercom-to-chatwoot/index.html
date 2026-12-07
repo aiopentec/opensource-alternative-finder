@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Migrate from Intercom to Chatwoot (December 02, 2026) — Step-by-Step Guide</title>
+  <title>How to Migrate from Intercom to Chatwoot (December 07, 2026) — Step-by-Step Guide</title>
   <meta name="description" content="Complete step-by-step guide to migrating from Intercom to Chatwoot. Export your data, set up Chatwoot, and switch your team — save $39-$139+/month.">
   <meta name="keywords" content="migrate Intercom to Chatwoot, Intercom to Chatwoot migration, how to switch from Intercom, Chatwoot migration guide">
   <link rel="canonical" href="https://osalfinder.com/migrate-intercom-to-chatwoot/">
   <meta name="robots" content="index, follow">
   <meta name="google-adsense-account" content="ca-pub-4633315697698743">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="How to Migrate from Intercom to Chatwoot (December 02, 2026) — Step-by-Step Guide">
+  <meta property="og:title" content="How to Migrate from Intercom to Chatwoot (December 07, 2026) — Step-by-Step Guide">
   <meta property="og:description" content="Complete step-by-step guide to migrating from Intercom to Chatwoot. Export your data, set up Chatwoot, and switch your team — save $39-$139+/month.">
   <meta property="og:url" content="https://osalfinder.com/migrate-intercom-to-chatwoot/">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4633315697698743" crossorigin="anonymous"></script>
@@ -24,19 +24,23 @@
   "step": [
     {
       "@type": "HowToStep",
-      "text": "Export your existing customer data, user attributes, and conversation histories from Intercom into CSV or JSON format using the Intercom Data Export API."
+      "text": "Export data from Intercom – use Intercom’s “Export all conversations” feature to download a JSON file containing messages, user profiles, and tags."
     },
     {
       "@type": "HowToStep",
-      "text": "Provision and configure your self-hosted Chatwoot instance using Docker or Kubernetes, ensuring PostgreSQL, Redis, and environment variables are properly set."
+      "text": "Prepare the target environment – provision a Linux server (or Kubernetes pod) with Docker, pull the official Chatwoot image, and run the setup script to create the database."
     },
     {
       "@type": "HowToStep",
-      "text": "Use the Chatwoot migration scripts or custom API scripts to map and import historical user profiles and contact records into your new Chatwoot database."
+      "text": "Transform JSON to CSV – convert the Intercom JSON into the CSV schema expected by Chatwoot’s import tool (columns: `conversation_id, sender_type, sender_id, body, created_at`)."
     },
     {
       "@type": "HowToStep",
-      "text": "Replace the Intercom JavaScript snippet on your website and applications with the Chatwoot widget script, then reconnect your shared inbox channels (email, WhatsApp, social media)."
+      "text": "Import via Chatwoot CLI – run `chatwoot import:conversations path/to/file.csv` which maps the data into the Chatwoot database."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Validate and go live – test a subset of conversations, configure channel webhooks (e.g., WhatsApp), and point your website widget to the new Chatwoot endpoint."
     }
   ]
 }
@@ -92,7 +96,7 @@
     <span class="hero-badge">💰 Save $39-$139+/month</span>
     <span class="hero-badge">🔓 Own your data</span>
     
-    <span class="hero-badge">📅 December 02, 2026</span>
+    <span class="hero-badge">📅 December 07, 2026</span>
   </div>
 </div>
 <div class="content">

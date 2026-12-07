@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Migrate from Loom to Cap (December 02, 2026) — Step-by-Step Guide</title>
+  <title>How to Migrate from Loom to Cap (December 07, 2026) — Step-by-Step Guide</title>
   <meta name="description" content="Complete step-by-step guide to migrating from Loom to Cap. Export your data, set up Cap, and switch your team — save Free / $12.50-$14.99/user/month.">
   <meta name="keywords" content="migrate Loom to Cap, Loom to Cap migration, how to switch from Loom, Cap migration guide">
   <link rel="canonical" href="https://osalfinder.com/migrate-loom-to-cap/">
   <meta name="robots" content="index, follow">
   <meta name="google-adsense-account" content="ca-pub-4633315697698743">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="How to Migrate from Loom to Cap (December 02, 2026) — Step-by-Step Guide">
+  <meta property="og:title" content="How to Migrate from Loom to Cap (December 07, 2026) — Step-by-Step Guide">
   <meta property="og:description" content="Complete step-by-step guide to migrating from Loom to Cap. Export your data, set up Cap, and switch your team — save Free / $12.50-$14.99/user/month.">
   <meta property="og:url" content="https://osalfinder.com/migrate-loom-to-cap/">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4633315697698743" crossorigin="anonymous"></script>
@@ -24,23 +24,23 @@
   "step": [
     {
       "@type": "HowToStep",
-      "text": "Export from Loom: In Loom’s admin console, use the “Export all videos” feature to download a ZIP containing MP4 files and a `metadata.json` manifest."
+      "text": "Export videos from Loom: Use Loom’s UI to download each video as an MP4 file; bulk export can be scripted via Loom’s API, which returns a JSON manifest with metadata."
     },
     {
       "@type": "HowToStep",
-      "text": "Prepare Cap server: Deploy Cap via Docker (`docker compose up -d`) and ensure the storage volume is mounted."
+      "text": "Prepare the Cap server: Deploy Cap using the official Docker Compose file or Helm chart, configure storage (e.g., S3‑compatible bucket or local volume), and enable TLS."
     },
     {
       "@type": "HowToStep",
-      "text": "Transform metadata: Write a small script (Python or Node) that reads `metadata.json` and converts each entry to Cap’s import JSON schema (`cap_import.json`)."
+      "text": "Import videos: Run the `cap-importer` CLI, pointing it to the directory of MP4 files and the JSON manifest (`cap-importer --source ./loom_export --metadata manifest.json`)."
     },
     {
       "@type": "HowToStep",
-      "text": "Import into Cap: Use Cap’s CLI tool `cap import --file cap_import.json --media-dir ./videos`."
+      "text": "Map users and permissions: Create matching user accounts in Cap (via the admin UI or API) and assign videos to the appropriate owners."
     },
     {
       "@type": "HowToStep",
-      "text": "Validate & update links: Run Cap’s verification command to ensure all videos are accessible, then update internal documentation or Slack links to point to the new Cap URLs."
+      "text": "Validate and decommission: Verify playback, sharing links, and analytics in Cap; once confirmed, disable Loom accounts and redirect users to the new platform."
     }
   ]
 }
@@ -96,7 +96,7 @@
     <span class="hero-badge">💰 Save Free / $12.50-$14.99/user/month</span>
     <span class="hero-badge">🔓 Own your data</span>
     
-    <span class="hero-badge">📅 December 02, 2026</span>
+    <span class="hero-badge">📅 December 07, 2026</span>
   </div>
 </div>
 <div class="content">

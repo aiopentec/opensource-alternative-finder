@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Migrate from Mailchimp to Listmonk (December 02, 2026) — Step-by-Step Guide</title>
+  <title>How to Migrate from Mailchimp to Listmonk (December 07, 2026) — Step-by-Step Guide</title>
   <meta name="description" content="Complete step-by-step guide to migrating from Mailchimp to Listmonk. Export your data, set up Listmonk, and switch your team — save Free / $13-$350+/month.">
   <meta name="keywords" content="migrate Mailchimp to Listmonk, Mailchimp to Listmonk migration, how to switch from Mailchimp, Listmonk migration guide">
   <link rel="canonical" href="https://osalfinder.com/migrate-mailchimp-to-listmonk/">
   <meta name="robots" content="index, follow">
   <meta name="google-adsense-account" content="ca-pub-4633315697698743">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="How to Migrate from Mailchimp to Listmonk (December 02, 2026) — Step-by-Step Guide">
+  <meta property="og:title" content="How to Migrate from Mailchimp to Listmonk (December 07, 2026) — Step-by-Step Guide">
   <meta property="og:description" content="Complete step-by-step guide to migrating from Mailchimp to Listmonk. Export your data, set up Listmonk, and switch your team — save Free / $13-$350+/month.">
   <meta property="og:url" content="https://osalfinder.com/migrate-mailchimp-to-listmonk/">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4633315697698743" crossorigin="anonymous"></script>
@@ -24,23 +24,23 @@
   "step": [
     {
       "@type": "HowToStep",
-      "text": "Export contacts from Mailchimp: Use the *Audience → Export Audience* feature to download a CSV file containing email, name, and merge fields."
+      "text": "Export contacts from Mailchimp via the *Audience → Export Audience* feature; download a CSV file containing email, name, tags, and merge fields."
     },
     {
       "@type": "HowToStep",
-      "text": "Prepare Listmonk import schema: Map CSV columns to Listmonk’s subscriber fields (email, name, custom attributes) and ensure UTF‑8 encoding."
+      "text": "Prepare the CSV to match Listmonk’s import schema (columns: `email`, `name`, `attributes_json`). Convert any custom fields into a JSON string."
     },
     {
       "@type": "HowToStep",
-      "text": "Create a new Listmonk instance: Deploy via Docker (`docker run -d -p 9000:9000 -v $(pwd)/data:/app/data listmonk/listmonk`) or binary on your server."
+      "text": "Set up Listmonk on a server (Docker compose or binary) and create a new campaign list via the UI or API."
     },
     {
       "@type": "HowToStep",
-      "text": "Import the CSV: In Listmonk’s admin UI, navigate to *Subscribers → Import* and upload the CSV; the system will validate and insert records."
+      "text": "Import the CSV using Listmonk’s *Import Subscribers* screen or the `/api/subscribers/import` endpoint (supports CSV and JSON)."
     },
     {
       "@type": "HowToStep",
-      "text": "Recreate campaigns: Export Mailchimp campaign HTML (or copy the source), then import or paste into Listmonk’s campaign editor, schedule, and send."
+      "text": "Recreate automations manually in Listmonk using its API/webhook system, then test a small batch before full launch."
     }
   ]
 }
@@ -96,7 +96,7 @@
     <span class="hero-badge">💰 Save Free / $13-$350+/month</span>
     <span class="hero-badge">🔓 Own your data</span>
     <span class="hero-badge">🖥️ Setup: Easy (~20 mins)</span>
-    <span class="hero-badge">📅 December 02, 2026</span>
+    <span class="hero-badge">📅 December 07, 2026</span>
   </div>
 </div>
 <div class="content">
