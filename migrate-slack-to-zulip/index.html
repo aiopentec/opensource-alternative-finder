@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Migrate from Slack to Zulip (December 07, 2026) — Step-by-Step Guide</title>
+  <title>How to Migrate from Slack to Zulip (December 09, 2026) — Step-by-Step Guide</title>
   <meta name="description" content="Complete step-by-step guide to migrating from Slack to Zulip. Export your data, set up Zulip, and switch your team — save $7.25-$15/user/month.">
   <meta name="keywords" content="migrate Slack to Zulip, Slack to Zulip migration, how to switch from Slack, Zulip migration guide">
   <link rel="canonical" href="https://osalfinder.com/migrate-slack-to-zulip/">
   <meta name="robots" content="index, follow">
   <meta name="google-adsense-account" content="ca-pub-4633315697698743">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="How to Migrate from Slack to Zulip (December 07, 2026) — Step-by-Step Guide">
+  <meta property="og:title" content="How to Migrate from Slack to Zulip (December 09, 2026) — Step-by-Step Guide">
   <meta property="og:description" content="Complete step-by-step guide to migrating from Slack to Zulip. Export your data, set up Zulip, and switch your team — save $7.25-$15/user/month.">
   <meta property="og:url" content="https://osalfinder.com/migrate-slack-to-zulip/">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4633315697698743" crossorigin="anonymous"></script>
@@ -24,23 +24,23 @@
   "step": [
     {
       "@type": "HowToStep",
-      "text": "Export Slack data – In Slack admin console, generate a JSON export of all public channels (and private channels if on an Enterprise plan)."
+      "text": "Export Slack data – In the Slack admin console, request a workspace export; Slack provides a JSON archive of messages, files, and user metadata."
     },
     {
       "@type": "HowToStep",
-      "text": "Prepare Zulip server – Install the latest stable Zulip release on your chosen host (Docker, Debian package, or source)."
+      "text": "Prepare Zulip server – Install the latest stable Zulip release on a Linux VM, configure PostgreSQL, Redis, and TLS."
     },
     {
       "@type": "HowToStep",
-      "text": "Convert export – Use Zulip’s `zulip-import` tool (`python3 manage.py import-slack-data <path-to-json>`) to transform Slack JSON into Zulip’s format."
+      "text": "Convert JSON to Zulip format – Use Zulip’s `import_slack` script (found in the `tools/import` directory) to transform Slack JSON into Zulip’s import schema."
     },
     {
       "@type": "HowToStep",
-      "text": "Create user accounts – Sync user emails via SCIM, LDAP, or bulk CSV import; set temporary passwords."
+      "text": "Run the import – Execute `./manage.py import-slack <path-to-converted-data>` on the Zulip server; the tool creates streams, topics, and users."
     },
     {
       "@type": "HowToStep",
-      "text": "Validate and go live – Verify channel structures, test integrations, then point team members to the new Zulip URL and decommission Slack."
+      "text": "Validate and switch – Verify channel fidelity, invite users to the new Zulip instance, and decommission Slack after a grace period."
     }
   ]
 }
@@ -96,7 +96,7 @@
     <span class="hero-badge">💰 Save $7.25-$15/user/month</span>
     <span class="hero-badge">🔓 Own your data</span>
     <span class="hero-badge">🖥️ Setup: Moderate (~1-2 hours)</span>
-    <span class="hero-badge">📅 December 07, 2026</span>
+    <span class="hero-badge">📅 December 09, 2026</span>
   </div>
 </div>
 <div class="content">

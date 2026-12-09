@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Migrate from Typeform to Formbricks (December 07, 2026) — Step-by-Step Guide</title>
+  <title>How to Migrate from Typeform to Formbricks (December 09, 2026) — Step-by-Step Guide</title>
   <meta name="description" content="Complete step-by-step guide to migrating from Typeform to Formbricks. Export your data, set up Formbricks, and switch your team — save Free / $25-$83/month.">
   <meta name="keywords" content="migrate Typeform to Formbricks, Typeform to Formbricks migration, how to switch from Typeform, Formbricks migration guide">
   <link rel="canonical" href="https://osalfinder.com/migrate-typeform-to-formbricks/">
   <meta name="robots" content="index, follow">
   <meta name="google-adsense-account" content="ca-pub-4633315697698743">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="How to Migrate from Typeform to Formbricks (December 07, 2026) — Step-by-Step Guide">
+  <meta property="og:title" content="How to Migrate from Typeform to Formbricks (December 09, 2026) — Step-by-Step Guide">
   <meta property="og:description" content="Complete step-by-step guide to migrating from Typeform to Formbricks. Export your data, set up Formbricks, and switch your team — save Free / $25-$83/month.">
   <meta property="og:url" content="https://osalfinder.com/migrate-typeform-to-formbricks/">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4633315697698743" crossorigin="anonymous"></script>
@@ -24,23 +24,23 @@
   "step": [
     {
       "@type": "HowToStep",
-      "text": "Export from Typeform: In the Typeform dashboard, go to *Results → Export* and download responses as a CSV or JSON file."
+      "text": "Export from Typeform: Use the Typeform dashboard → *Results* → *Export* to download responses as a CSV file (or pull JSON via the Typeform API)."
     },
     {
       "@type": "HowToStep",
-      "text": "Prepare the data: Map Typeform fields to Formbricks schema (e.g., `question_id` → `field_key`). Ensure timestamps are ISO‑8601."
+      "text": "Prepare the data: Map Typeform fields to Formbricks schema; ensure column names match the `responses` table structure."
     },
     {
       "@type": "HowToStep",
-      "text": "Set up Formbricks: Deploy the Docker image or use the Helm chart on your chosen server, configure the database, and create the target survey in the UI."
+      "text": "Set up Formbricks: Deploy the Docker compose stack, configure PostgreSQL, and run the initial migration scripts."
     },
     {
       "@type": "HowToStep",
-      "text": "Import via API: Use Formbricks’ `/api/v1/responses/bulk` endpoint to POST the prepared JSON payload."
+      "text": "Import data: Use Formbricks’ CLI `fb import --format csv --file path/to/export.csv` to load the CSV into the system."
     },
     {
       "@type": "HowToStep",
-      "text": "Validate & Go Live: Verify imported responses in the Formbricks dashboard, adjust any conditional logic, and point your live form URLs to the new self‑hosted instance."
+      "text": "Validate & reconnect: Verify that all responses appear in the Formbricks UI, then re‑create any webhooks or SDK integrations in your application."
     }
   ]
 }
@@ -96,7 +96,7 @@
     <span class="hero-badge">💰 Save Free / $25-$83/month</span>
     <span class="hero-badge">🔓 Own your data</span>
     
-    <span class="hero-badge">📅 December 07, 2026</span>
+    <span class="hero-badge">📅 December 09, 2026</span>
   </div>
 </div>
 <div class="content">

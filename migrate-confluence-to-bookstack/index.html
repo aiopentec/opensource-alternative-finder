@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Migrate from Confluence to BookStack (December 07, 2026) — Step-by-Step Guide</title>
+  <title>How to Migrate from Confluence to BookStack (December 09, 2026) — Step-by-Step Guide</title>
   <meta name="description" content="Complete step-by-step guide to migrating from Confluence to BookStack. Export your data, set up BookStack, and switch your team — save $5.75-$11/user/month.">
   <meta name="keywords" content="migrate Confluence to BookStack, Confluence to BookStack migration, how to switch from Confluence, BookStack migration guide">
   <link rel="canonical" href="https://osalfinder.com/migrate-confluence-to-bookstack/">
   <meta name="robots" content="index, follow">
   <meta name="google-adsense-account" content="ca-pub-4633315697698743">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="How to Migrate from Confluence to BookStack (December 07, 2026) — Step-by-Step Guide">
+  <meta property="og:title" content="How to Migrate from Confluence to BookStack (December 09, 2026) — Step-by-Step Guide">
   <meta property="og:description" content="Complete step-by-step guide to migrating from Confluence to BookStack. Export your data, set up BookStack, and switch your team — save $5.75-$11/user/month.">
   <meta property="og:url" content="https://osalfinder.com/migrate-confluence-to-bookstack/">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4633315697698743" crossorigin="anonymous"></script>
@@ -24,23 +24,23 @@
   "step": [
     {
       "@type": "HowToStep",
-      "text": "Export from Confluence: In Confluence Cloud, navigate to *Space Settings → Content Tools → Export* and choose the *XML* format (full space export)."
+      "text": "Export from Confluence: In Confluence, go to *Space Settings → Content Tools → Export* and select XML (full space) or HTML for individual pages."
     },
     {
       "@type": "HowToStep",
-      "text": "Convert XML to Markdown: Use the open‑source tool `confluence2markdown` to transform the XML into a folder of markdown files preserving page hierarchy."
+      "text": "Prepare the XML: Unzip the export and verify the `entities.xml` file contains the pages you need."
     },
     {
       "@type": "HowToStep",
-      "text": "Set up BookStack: Deploy BookStack on a LAMP/LEMP stack (Docker compose is recommended) and configure your database and web server."
+      "text": "Install BookStack Import Script: Clone the community `bookstack-confluence-import` repository and follow its README to place the XML in the `import` directory."
     },
     {
       "@type": "HowToStep",
-      "text": "Import content: In BookStack, go to *Settings → Import* and upload the generated markdown zip file; the system will recreate books, chapters, and pages automatically."
+      "text": "Run the Import: Execute `php artisan bookstack:import-confluence path/to/export.xml`. The script maps spaces to Books, pages to Pages, and preserves hierarchy."
     },
     {
       "@type": "HowToStep",
-      "text": "Validate & Refine: Review imported pages for formatting issues, re‑assign permissions, and point users to the new URL."
+      "text": "Validate & Adjust: Review imported content in BookStack, fix any broken links or formatting issues, and set up role‑based permissions to match your security model."
     }
   ]
 }
@@ -96,7 +96,7 @@
     <span class="hero-badge">💰 Save $5.75-$11/user/month</span>
     <span class="hero-badge">🔓 Own your data</span>
     
-    <span class="hero-badge">📅 December 07, 2026</span>
+    <span class="hero-badge">📅 December 09, 2026</span>
   </div>
 </div>
 <div class="content">
