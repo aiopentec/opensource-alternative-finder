@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Migrate from Dropbox to Nextcloud (December 09, 2026) — Step-by-Step Guide</title>
+  <title>How to Migrate from Dropbox to Nextcloud (December 10, 2026) — Step-by-Step Guide</title>
   <meta name="description" content="Complete step-by-step guide to migrating from Dropbox to Nextcloud. Export your data, set up Nextcloud, and switch your team — save $9.99-$16.58/user/month.">
   <meta name="keywords" content="migrate Dropbox to Nextcloud, Dropbox to Nextcloud migration, how to switch from Dropbox, Nextcloud migration guide">
   <link rel="canonical" href="https://osalfinder.com/migrate-dropbox-to-nextcloud/">
   <meta name="robots" content="index, follow">
   <meta name="google-adsense-account" content="ca-pub-4633315697698743">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="How to Migrate from Dropbox to Nextcloud (December 09, 2026) — Step-by-Step Guide">
+  <meta property="og:title" content="How to Migrate from Dropbox to Nextcloud (December 10, 2026) — Step-by-Step Guide">
   <meta property="og:description" content="Complete step-by-step guide to migrating from Dropbox to Nextcloud. Export your data, set up Nextcloud, and switch your team — save $9.99-$16.58/user/month.">
   <meta property="og:url" content="https://osalfinder.com/migrate-dropbox-to-nextcloud/">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4633315697698743" crossorigin="anonymous"></script>
@@ -24,23 +24,23 @@
   "step": [
     {
       "@type": "HowToStep",
-      "text": "Export existing user file structures and directory trees from Dropbox using the local desktop sync client or bulk download tools into a local staging directory."
+      "text": "Export data from Dropbox – Use the Dropbox “Export” feature to download a `.zip` archive of each folder and a `metadata.csv` file containing sharing info."
     },
     {
       "@type": "HowToStep",
-      "text": "Provision a production Nextcloud server instance, configuring secure SSL/TLS certificates, a relational database (PostgreSQL or MariaDB), and local or object storage backends."
+      "text": "Provision a Nextcloud server – Install Nextcloud on a Linux VM (Ubuntu 22.04 LTS recommended) following the official quick‑start guide."
     },
     {
       "@type": "HowToStep",
-      "text": "Import the exported files into the Nextcloud server file directory or ingest them using the `occ files:scan` command-line tool to populate the Nextcloud database index."
+      "text": "Create user accounts – Sync user lists via LDAP/Active Directory or import a CSV of usernames with the `occ:user:import` command."
     },
     {
       "@type": "HowToStep",
-      "text": "Create user accounts and assign permission groups within Nextcloud matching the legacy Dropbox user permission matrix."
+      "text": "Import files – Upload the `.zip` archives through the web UI or use the `occ:files:scan` OCC command to ingest them into each user’s home directory."
     },
     {
       "@type": "HowToStep",
-      "text": "Deploy the Nextcloud desktop and mobile synchronization clients to end-user workstations, pointing them to the new self-hosted server URL."
+      "text": "Recreate shares – Parse `metadata.csv` and use the Nextcloud Sharing API to re‑establish folder permissions; validate with a few test users before full rollout."
     }
   ]
 }
@@ -96,7 +96,7 @@
     <span class="hero-badge">💰 Save $9.99-$16.58/user/month</span>
     <span class="hero-badge">🔓 Own your data</span>
     <span class="hero-badge">🖥️ Setup: Moderate (~1-2 hours)</span>
-    <span class="hero-badge">📅 December 09, 2026</span>
+    <span class="hero-badge">📅 December 10, 2026</span>
   </div>
 </div>
 <div class="content">

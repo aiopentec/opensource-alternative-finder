@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Migrate from Hotjar to OpenReplay (December 09, 2026) — Step-by-Step Guide</title>
+  <title>How to Migrate from Hotjar to OpenReplay (December 10, 2026) — Step-by-Step Guide</title>
   <meta name="description" content="Complete step-by-step guide to migrating from Hotjar to OpenReplay. Export your data, set up OpenReplay, and switch your team — save Free / $32-$80+/month.">
   <meta name="keywords" content="migrate Hotjar to OpenReplay, Hotjar to OpenReplay migration, how to switch from Hotjar, OpenReplay migration guide">
   <link rel="canonical" href="https://osalfinder.com/migrate-hotjar-to-openreplay/">
   <meta name="robots" content="index, follow">
   <meta name="google-adsense-account" content="ca-pub-4633315697698743">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="How to Migrate from Hotjar to OpenReplay (December 09, 2026) — Step-by-Step Guide">
+  <meta property="og:title" content="How to Migrate from Hotjar to OpenReplay (December 10, 2026) — Step-by-Step Guide">
   <meta property="og:description" content="Complete step-by-step guide to migrating from Hotjar to OpenReplay. Export your data, set up OpenReplay, and switch your team — save Free / $32-$80+/month.">
   <meta property="og:url" content="https://osalfinder.com/migrate-hotjar-to-openreplay/">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4633315697698743" crossorigin="anonymous"></script>
@@ -24,23 +24,23 @@
   "step": [
     {
       "@type": "HowToStep",
-      "text": "Export recordings from Hotjar via the Data Export API (CSV of session metadata + MP4 video files)."
+      "text": "Export Hotjar recordings – use Hotjar’s CSV export for session metadata and the “Export recordings” ZIP (contains MP4 files)."
     },
     {
       "@type": "HowToStep",
-      "text": "Convert the MP4 files to the OpenReplay replay format using the open‑source `hotjar-to-openreplay` conversion script (available on GitHub)."
+      "text": "Set up OpenReplay – deploy the Docker‑Compose stack or Helm chart on your preferred environment; configure PostgreSQL and ClickHouse."
     },
     {
       "@type": "HowToStep",
-      "text": "Deploy OpenReplay on your infrastructure (Docker Compose or Helm chart) and configure the PostgreSQL/ClickHouse storage."
+      "text": "Install the OpenReplay SDK – replace the Hotjar script tag with the OpenReplay JavaScript snippet, preserving your existing build pipeline."
     },
     {
       "@type": "HowToStep",
-      "text": "Import the converted sessions with the `openreplay-import` CLI, pointing it at your storage bucket."
+      "text": "Import metadata – run the `openreplay-import` CLI tool (bundled with the server) to ingest the CSV metadata; raw video files are not needed because OpenReplay records from the live site."
     },
     {
       "@type": "HowToStep",
-      "text": "Validate that session IDs, timestamps, and user identifiers match; update your front‑end SDK to the OpenReplay script tag."
+      "text": "Validate and tune – verify that session replays appear, adjust sampling rates, and decommission the Hotjar script."
     }
   ]
 }
@@ -96,7 +96,7 @@
     <span class="hero-badge">💰 Save Free / $32-$80+/month</span>
     <span class="hero-badge">🔓 Own your data</span>
     
-    <span class="hero-badge">📅 December 09, 2026</span>
+    <span class="hero-badge">📅 December 10, 2026</span>
   </div>
 </div>
 <div class="content">
