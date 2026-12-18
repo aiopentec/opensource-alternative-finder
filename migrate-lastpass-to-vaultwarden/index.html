@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Migrate from LastPass to Vaultwarden (December 10, 2026) — Step-by-Step Guide</title>
+  <title>How to Migrate from LastPass to Vaultwarden (December 18, 2026) — Step-by-Step Guide</title>
   <meta name="description" content="Complete step-by-step guide to migrating from LastPass to Vaultwarden. Export your data, set up Vaultwarden, and switch your team — save Free / $3-$4/user/month.">
   <meta name="keywords" content="migrate LastPass to Vaultwarden, LastPass to Vaultwarden migration, how to switch from LastPass, Vaultwarden migration guide">
   <link rel="canonical" href="https://osalfinder.com/migrate-lastpass-to-vaultwarden/">
   <meta name="robots" content="index, follow">
   <meta name="google-adsense-account" content="ca-pub-4633315697698743">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="How to Migrate from LastPass to Vaultwarden (December 10, 2026) — Step-by-Step Guide">
+  <meta property="og:title" content="How to Migrate from LastPass to Vaultwarden (December 18, 2026) — Step-by-Step Guide">
   <meta property="og:description" content="Complete step-by-step guide to migrating from LastPass to Vaultwarden. Export your data, set up Vaultwarden, and switch your team — save Free / $3-$4/user/month.">
   <meta property="og:url" content="https://osalfinder.com/migrate-lastpass-to-vaultwarden/">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4633315697698743" crossorigin="anonymous"></script>
@@ -24,23 +24,23 @@
   "step": [
     {
       "@type": "HowToStep",
-      "text": "Export all vault items from LastPass via the CSV export feature (Settings → Advanced → Export)."
+      "text": "Export from LastPass – In the LastPass vault, use Tools → Export to download a CSV file of all items."
     },
     {
       "@type": "HowToStep",
-      "text": "Convert the CSV to Bitwarden‑compatible JSON using the open‑source `lastpass-to-bitwarden` converter or a Python script."
+      "text": "Prepare the CSV – Remove any columns not recognized by Bitwarden (e.g., “Notes”). Save as UTF‑8."
     },
     {
       "@type": "HowToStep",
-      "text": "Deploy Vaultwarden (Docker recommended) on your chosen host, configure TLS and a persistent SQLite or PostgreSQL database."
+      "text": "Set up Vaultwarden – Deploy Vaultwarden via Docker (`docker run -d ...`) or a binary on your server, configure HTTPS and a persistent database."
     },
     {
       "@type": "HowToStep",
-      "text": "Import the JSON file through the Vaultwarden web UI (Settings → Tools → Import Data) or via the Bitwarden CLI (`bw import`)."
+      "text": "Import using Bitwarden CLI – Install the Bitwarden CLI (`bw`) and run `bw import vaultwarden < exported.csv`. Vaultwarden’s API will accept the import."
     },
     {
       "@type": "HowToStep",
-      "text": "Validate by logging in with a test account, checking that shared folders, notes, and 2FA entries migrated correctly, then decommission LastPass accounts."
+      "text": "Verify and Decommission – Test login, sharing, and autofill for a pilot group; once confirmed, disable LastPass accounts and point users to the new Vaultwarden URL."
     }
   ]
 }
@@ -96,7 +96,7 @@
     <span class="hero-badge">💰 Save Free / $3-$4/user/month</span>
     <span class="hero-badge">🔓 Own your data</span>
     
-    <span class="hero-badge">📅 December 10, 2026</span>
+    <span class="hero-badge">📅 December 18, 2026</span>
   </div>
 </div>
 <div class="content">

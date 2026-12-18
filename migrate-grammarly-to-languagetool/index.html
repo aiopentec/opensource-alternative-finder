@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Migrate from Grammarly to LanguageTool (December 10, 2026) — Step-by-Step Guide</title>
+  <title>How to Migrate from Grammarly to LanguageTool (December 18, 2026) — Step-by-Step Guide</title>
   <meta name="description" content="Complete step-by-step guide to migrating from Grammarly to LanguageTool. Export your data, set up LanguageTool, and switch your team — save Free / $12-$15/month.">
   <meta name="keywords" content="migrate Grammarly to LanguageTool, Grammarly to LanguageTool migration, how to switch from Grammarly, LanguageTool migration guide">
   <link rel="canonical" href="https://osalfinder.com/migrate-grammarly-to-languagetool/">
   <meta name="robots" content="index, follow">
   <meta name="google-adsense-account" content="ca-pub-4633315697698743">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="How to Migrate from Grammarly to LanguageTool (December 10, 2026) — Step-by-Step Guide">
+  <meta property="og:title" content="How to Migrate from Grammarly to LanguageTool (December 18, 2026) — Step-by-Step Guide">
   <meta property="og:description" content="Complete step-by-step guide to migrating from Grammarly to LanguageTool. Export your data, set up LanguageTool, and switch your team — save Free / $12-$15/month.">
   <meta property="og:url" content="https://osalfinder.com/migrate-grammarly-to-languagetool/">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4633315697698743" crossorigin="anonymous"></script>
@@ -24,23 +24,23 @@
   "step": [
     {
       "@type": "HowToStep",
-      "text": "Export content – In Grammarly, copy text manually or use the “Download data” option (JSON) from the account privacy page."
+      "text": "Export Grammarly data – Request a GDPR data export from Grammarly; the result is a ZIP containing JSON files with user corrections and preferences."
     },
     {
       "@type": "HowToStep",
-      "text": "Set up LanguageTool server – Install the latest LanguageTool‑Community JAR, configure a reverse proxy, and start the service (`java -jar languagetool-server.jar`)."
+      "text": "Set up LanguageTool server – Deploy the Docker image `languagetool/languagetool` on an internal VM or Kubernetes cluster, exposing the REST API on port 8010."
     },
     {
       "@type": "HowToStep",
-      "text": "Import rules (optional) – Convert any custom Grammarly style preferences into LanguageTool XML rule files and place them in the `rules/` directory."
+      "text": "Convert JSON to LT format – Use the open‑source script `gt2lt.py` (available on GitHub) to transform Grammarly JSON entries into LanguageTool’s plain‑text correction format."
     },
     {
       "@type": "HowToStep",
-      "text": "Integrate – Connect your editors to the LanguageTool REST API (POST `/v2/check`) or install the LibreOffice/Chrome extensions."
+      "text": "Import corrections – Feed the converted files into LanguageTool via its `/v2/check` endpoint or bulk‑load them into the custom dictionary through the admin UI."
     },
     {
       "@type": "HowToStep",
-      "text": "Validate – Run a batch of representative documents through both services, compare error reports, and adjust rule severity as needed."
+      "text": "Roll out extensions – Install the LanguageTool browser extension and configure IDE plugins to point to your internal server URL."
     }
   ]
 }
@@ -96,7 +96,7 @@
     <span class="hero-badge">💰 Save Free / $12-$15/month</span>
     <span class="hero-badge">🔓 Own your data</span>
     
-    <span class="hero-badge">📅 December 10, 2026</span>
+    <span class="hero-badge">📅 December 18, 2026</span>
   </div>
 </div>
 <div class="content">
