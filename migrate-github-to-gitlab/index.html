@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Migrate from GitHub to GitLab (December 18, 2026) — Step-by-Step Guide</title>
+  <title>How to Migrate from GitHub to GitLab (December 20, 2026) — Step-by-Step Guide</title>
   <meta name="description" content="Complete step-by-step guide to migrating from GitHub to GitLab. Export your data, set up GitLab, and switch your team — save Free / $7-$21/user/month.">
   <meta name="keywords" content="migrate GitHub to GitLab, GitHub to GitLab migration, how to switch from GitHub, GitLab migration guide">
   <link rel="canonical" href="https://osalfinder.com/migrate-github-to-gitlab/">
   <meta name="robots" content="index, follow">
   <meta name="google-adsense-account" content="ca-pub-4633315697698743">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="How to Migrate from GitHub to GitLab (December 18, 2026) — Step-by-Step Guide">
+  <meta property="og:title" content="How to Migrate from GitHub to GitLab (December 20, 2026) — Step-by-Step Guide">
   <meta property="og:description" content="Complete step-by-step guide to migrating from GitHub to GitLab. Export your data, set up GitLab, and switch your team — save Free / $7-$21/user/month.">
   <meta property="og:url" content="https://osalfinder.com/migrate-github-to-gitlab/">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4633315697698743" crossorigin="anonymous"></script>
@@ -24,23 +24,23 @@
   "step": [
     {
       "@type": "HowToStep",
-      "text": "Export your GitHub repository data, including issues, pull requests, and wiki pages, using GitHub's built-in migration API or repository export tools."
+      "text": "Export repositories from GitHub – use the “Export repository” feature to download a `.zip` or `.tar.gz` archive, or clone via `git clone --mirror`."
     },
     {
       "@type": "HowToStep",
-      "text": "Prepare your target GitLab instance (cloud or self-hosted) and ensure administrative permissions are configured for project imports."
+      "text": "Create a GitLab project – in GitLab UI, click New project → Import project → GitHub and provide a personal access token with `repo` scope."
     },
     {
       "@type": "HowToStep",
-      "text": "Use the native GitLab GitHub Importer tool, providing a GitHub Personal Access Token to map repositories, pull requests, and user identities."
+      "text": "Import issues and pull requests – run the official `gitlab-importer` script (`gitlab-ci-migrate`) which consumes the GitHub API JSON dump."
     },
     {
       "@type": "HowToStep",
-      "text": "Update your local Git remotes across development teams from your old GitHub URLs to your new GitLab endpoints."
+      "text": "Migrate CI/CD pipelines – translate GitHub Actions workflows (`.github/workflows/*.yml`) to GitLab CI (`.gitlab-ci.yml`) manually or with the community‑provided conversion tool."
     },
     {
       "@type": "HowToStep",
-      "text": "Reconfigure your CI/CD pipelines by translating GitHub Actions workflows (`.github/workflows`) into GitLab CI/CD pipeline definitions (`.gitlab-ci.yml`)."
+      "text": "Validate and switch DNS/webhooks – update webhooks, CI variables, and repository URLs to point to the new GitLab instance, then decommission the GitHub repo."
     }
   ]
 }
@@ -96,7 +96,7 @@
     <span class="hero-badge">💰 Save Free / $7-$21/user/month</span>
     <span class="hero-badge">🔓 Own your data</span>
     <span class="hero-badge">🖥️ Setup: Advanced (~3-4 hours)</span>
-    <span class="hero-badge">📅 December 18, 2026</span>
+    <span class="hero-badge">📅 December 20, 2026</span>
   </div>
 </div>
 <div class="content">

@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Migrate from Slack to Element (December 18, 2026) — Step-by-Step Guide</title>
+  <title>How to Migrate from Slack to Element (December 20, 2026) — Step-by-Step Guide</title>
   <meta name="description" content="Complete step-by-step guide to migrating from Slack to Element. Export your data, set up Element, and switch your team — save $7.25-$15/user/month.">
   <meta name="keywords" content="migrate Slack to Element, Slack to Element migration, how to switch from Slack, Element migration guide">
   <link rel="canonical" href="https://osalfinder.com/migrate-slack-to-element/">
   <meta name="robots" content="index, follow">
   <meta name="google-adsense-account" content="ca-pub-4633315697698743">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="How to Migrate from Slack to Element (December 18, 2026) — Step-by-Step Guide">
+  <meta property="og:title" content="How to Migrate from Slack to Element (December 20, 2026) — Step-by-Step Guide">
   <meta property="og:description" content="Complete step-by-step guide to migrating from Slack to Element. Export your data, set up Element, and switch your team — save $7.25-$15/user/month.">
   <meta property="og:url" content="https://osalfinder.com/migrate-slack-to-element/">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4633315697698743" crossorigin="anonymous"></script>
@@ -24,23 +24,23 @@
   "step": [
     {
       "@type": "HowToStep",
-      "text": "Export Slack data – In the Slack admin console, generate a workspace export (JSON + CSV files) covering messages, files, and channel metadata."
+      "text": "Export Slack data – Use Slack’s `workspace export` tool to generate a JSON or ZIP archive of messages and files."
     },
     {
       "@type": "HowToStep",
-      "text": "Set up a Matrix homeserver – Deploy Synapse (or Dendrite) on a VM or container, configure TLS, and create an admin account."
+      "text": "Set up a Matrix homeserver – Deploy Synapse (or another compliant server) on your chosen infrastructure, configure TLS, and enable the `element-web` client."
     },
     {
       "@type": "HowToStep",
-      "text": "Convert Slack export – Use the open‑source `slack2matrix` conversion script to transform JSON messages into Matrix event format."
+      "text": "Convert data – Run an open‑source converter such as `slack2matrix` to transform Slack JSON into Matrix room events."
     },
     {
       "@type": "HowToStep",
-      "text": "Import into Synapse – Run Synapse’s `importer` tool with the generated event files; verify room creation and user mapping."
+      "text": "Import into Synapse – Use Synapse’s `importer` (`./manage.py import_rooms`) to ingest the converted rooms and histories."
     },
     {
       "@type": "HowToStep",
-      "text": "Onboard users – Invite former Slack users to register on the new Element instance, optionally using SSO (SAML/OIDC) to preserve credentials, then decommission the Slack workspace."
+      "text": "Onboard users – Create Matrix accounts for all Slack users, optionally using SCIM or LDAP sync, and provide training on Element’s UI and encrypted rooms."
     }
   ]
 }
@@ -96,7 +96,7 @@
     <span class="hero-badge">💰 Save $7.25-$15/user/month</span>
     <span class="hero-badge">🔓 Own your data</span>
     <span class="hero-badge">🖥️ Setup: Moderate (~2 hours)</span>
-    <span class="hero-badge">📅 December 18, 2026</span>
+    <span class="hero-badge">📅 December 20, 2026</span>
   </div>
 </div>
 <div class="content">

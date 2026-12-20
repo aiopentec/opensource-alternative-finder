@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Migrate from Zendesk to Zammad (December 18, 2026) — Step-by-Step Guide</title>
+  <title>How to Migrate from Zendesk to Zammad (December 20, 2026) — Step-by-Step Guide</title>
   <meta name="description" content="Complete step-by-step guide to migrating from Zendesk to Zammad. Export your data, set up Zammad, and switch your team — save $19-$115/user/month.">
   <meta name="keywords" content="migrate Zendesk to Zammad, Zendesk to Zammad migration, how to switch from Zendesk, Zammad migration guide">
   <link rel="canonical" href="https://osalfinder.com/migrate-zendesk-to-zammad/">
   <meta name="robots" content="index, follow">
   <meta name="google-adsense-account" content="ca-pub-4633315697698743">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="How to Migrate from Zendesk to Zammad (December 18, 2026) — Step-by-Step Guide">
+  <meta property="og:title" content="How to Migrate from Zendesk to Zammad (December 20, 2026) — Step-by-Step Guide">
   <meta property="og:description" content="Complete step-by-step guide to migrating from Zendesk to Zammad. Export your data, set up Zammad, and switch your team — save $19-$115/user/month.">
   <meta property="og:url" content="https://osalfinder.com/migrate-zendesk-to-zammad/">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4633315697698743" crossorigin="anonymous"></script>
@@ -24,23 +24,23 @@
   "step": [
     {
       "@type": "HowToStep",
-      "text": "Export data from Zendesk – Use Zendesk’s built‑in “Export” tool to download tickets, users, and organizations as a CSV or JSON archive."
+      "text": "Export data from Zendesk – Use Zendesk’s *Export* feature to download tickets, users, and organizations as a JSON archive."
     },
     {
       "@type": "HowToStep",
-      "text": "Prepare the Zammad environment – Install Zammad on a Linux server (Docker or native package), configure database, and enable LDAP/SMTP as needed."
+      "text": "Prepare the target environment – Provision a Linux server, install Docker or the native package, and configure PostgreSQL/MySQL for Zammad."
     },
     {
       "@type": "HowToStep",
-      "text": "Convert export format – Run Zammad’s `zammad-import` script (available in the official repo) to transform Zendesk CSV/JSON into Zammad’s import schema."
+      "text": "Run Zammad’s import script – Clone the `zammad-import` repository, place the Zendesk JSON file, and execute `rake zammad:import:zendesk`."
     },
     {
       "@type": "HowToStep",
-      "text": "Import tickets and users – Execute `zammad import` command, verify data integrity, and map custom fields manually if required."
+      "text": "Validate migrated data – Check ticket counts, user mappings, and attachment integrity in the Zammad UI."
     },
     {
       "@type": "HowToStep",
-      "text": "Switch channels and go live – Update DNS/SMTP settings to point incoming mail to Zammad, deactivate Zendesk agents, and monitor for any missing tickets during the first week."
+      "text": "Switch DNS and channels – Update MX records, webhook URLs, and chat widgets to point to the new Zammad instance, then deactivate Zendesk."
     }
   ]
 }
@@ -96,7 +96,7 @@
     <span class="hero-badge">💰 Save $19-$115/user/month</span>
     <span class="hero-badge">🔓 Own your data</span>
     
-    <span class="hero-badge">📅 December 18, 2026</span>
+    <span class="hero-badge">📅 December 20, 2026</span>
   </div>
 </div>
 <div class="content">

@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Migrate from Discord to Element (December 18, 2026) — Step-by-Step Guide</title>
+  <title>How to Migrate from Discord to Element (December 20, 2026) — Step-by-Step Guide</title>
   <meta name="description" content="Complete step-by-step guide to migrating from Discord to Element. Export your data, set up Element, and switch your team — save Free / $9.99/month.">
   <meta name="keywords" content="migrate Discord to Element, Discord to Element migration, how to switch from Discord, Element migration guide">
   <link rel="canonical" href="https://osalfinder.com/migrate-discord-to-element/">
   <meta name="robots" content="index, follow">
   <meta name="google-adsense-account" content="ca-pub-4633315697698743">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="How to Migrate from Discord to Element (December 18, 2026) — Step-by-Step Guide">
+  <meta property="og:title" content="How to Migrate from Discord to Element (December 20, 2026) — Step-by-Step Guide">
   <meta property="og:description" content="Complete step-by-step guide to migrating from Discord to Element. Export your data, set up Element, and switch your team — save Free / $9.99/month.">
   <meta property="og:url" content="https://osalfinder.com/migrate-discord-to-element/">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4633315697698743" crossorigin="anonymous"></script>
@@ -24,23 +24,23 @@
   "step": [
     {
       "@type": "HowToStep",
-      "text": "In Discord, open User Settings → Advanced → Export Data and download the JSON archive."
+      "text": "Export Discord data – In Discord Settings → “Privacy & Safety,” request a data export; the result is a ZIP containing JSON files of messages, channels, and user metadata."
     },
     {
       "@type": "HowToStep",
-      "text": "Set up a Matrix homeserver (Synapse, Dendrite, or Conduit) on a VM or bare metal, configure TLS and domain."
+      "text": "Set up a Matrix homeserver – Deploy Element’s reference homeserver (Synapse) on a VM or container, configure TLS, and enable federation if needed."
     },
     {
       "@type": "HowToStep",
-      "text": "Install the element‑import tool (`pip install matrix-nio[import]`) and run `matrix-import --json discord_export.json --homeserver https://your.homeserver`."
+      "text": "Convert JSON to Matrix format – Use the open‑source tool `discord‑to‑matrix` (available on GitHub) to transform Discord JSON archives into Matrix Event JSON."
     },
     {
       "@type": "HowToStep",
-      "text": "Create corresponding rooms in Element, map Discord channels to Matrix rooms, and invite users via bulk invite CSV."
+      "text": "Import into Synapse – Run Synapse’s `matrix-archive` import script, pointing it at the converted JSON directory."
     },
     {
       "@type": "HowToStep",
-      "text": "Decommission Discord channels after confirming all critical history and bots have been replicated or replaced."
+      "text": "Invite users and decommission Discord – Send Matrix invite links, provide onboarding docs, and optionally enable a bridge (e.g., `matrix-appservice-discord`) to forward any remaining messages during the transition period."
     }
   ]
 }
@@ -96,7 +96,7 @@
     <span class="hero-badge">💰 Save Free / $9.99/month</span>
     <span class="hero-badge">🔓 Own your data</span>
     <span class="hero-badge">🖥️ Setup: Moderate (~2 hours)</span>
-    <span class="hero-badge">📅 December 18, 2026</span>
+    <span class="hero-badge">📅 December 20, 2026</span>
   </div>
 </div>
 <div class="content">
